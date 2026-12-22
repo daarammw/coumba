@@ -1,0 +1,51 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,330,1
+Style: Card,Anton,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,9,0,8,40,40,170,1
+Style: Sign,Anton,50,&H00151515,&H00151515,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Phone,Montserrat Black,40,&H00303030,&H00303030,&H00E8E8E8,&H00E8E8E8,-1,0,0,0,100,100,0,0,3,8,0,5,0,0,0,1
+Style: End,Anton,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,9,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.05,0:00:03.95,Sub,,0,0,0,,Il arrive à dix heures.
+Dialogue: 0,0:00:04.05,0:00:05.95,Sub,,0,0,0,,Qui ?
+Dialogue: 0,0:00:06.05,0:00:07.95,Sub,,0,0,0,,Le cousin.
+Dialogue: 0,0:00:12.08,0:00:14.63,Sub,,0,0,0,,Je vous présente mon cousin, Karim. Médecin.
+Dialogue: 0,0:00:16.03,0:00:17.48,Sub,,0,0,0,,…Et célibataire.
+Dialogue: 0,0:00:17.58,0:00:20.03,Sub,,0,0,0,,Sant Yàlla.\N{\c&H33CCFF&\fs52}(Dieu merci)
+Dialogue: 0,0:00:20.15,0:00:22.00,Sub,,0,0,0,,On m'a dit que tu étais une reine.
+Dialogue: 0,0:00:22.05,0:00:23.53,Sub,,0,0,0,,On t'a menti.
+Dialogue: 0,0:00:23.60,0:00:25.03,Sub,,0,0,0,,J'aime les femmes difficiles.
+Dialogue: 0,0:00:25.10,0:00:26.53,Sub,,0,0,0,,Elle aime pas les fleurs.
+Dialogue: 0,0:00:32.13,0:00:33.52,Sub,,0,0,0,,Maman, c'est pour toi.
+Dialogue: 0,0:00:33.58,0:00:35.06,Sub,,0,0,0,,…C'était pour toi.
+Dialogue: 0,0:00:35.13,0:00:36.52,Sub,,0,0,0,,Maintenant, c'est pour elle.
+Dialogue: 0,0:00:36.58,0:00:38.48,Sub,,0,0,0,,Il est gentil, hein ?
+Dialogue: 0,0:00:38.55,0:00:40.08,Sub,,0,0,0,,Non.
+Dialogue: 0,0:00:42.11,0:00:44.55,Sub,,0,0,0,,J'ai une clinique, une Mercedes, une villa…
+Dialogue: 0,0:00:44.61,0:00:45.55,Sub,,0,0,0,,Hm.
+Dialogue: 0,0:00:45.61,0:00:47.01,Sub,,0,0,0,,Tu ne dis rien ?
+Dialogue: 0,0:00:47.07,0:00:48.05,Sub,,0,0,0,,Hm.
+Dialogue: 0,0:00:53.63,0:00:55.57,Sub,,0,0,0,,Karim… c'est ta femme qui appelle.
+Dialogue: 0,0:00:55.63,0:00:57.53,Sub,,0,0,0,,C'est… une collègue.
+Dialogue: 0,0:00:57.73,0:01:00.13,Sub,,0,0,0,,Hm.
+Dialogue: 0,0:01:02.16,0:01:03.64,Sub,,0,0,0,,Maman Binetou… je peux expliquer.
+Dialogue: 0,0:01:06.63,0:01:08.56,Sub,,0,0,0,,Médecin… et marié ?
+Dialogue: 0,0:01:08.63,0:01:10.16,Sub,,0,0,0,,Oh non…
+Dialogue: 0,0:01:10.29,0:01:12.14,Sub,,0,0,0,,Reviens ici !
+Dialogue: 0,0:01:12.19,0:01:13.63,Sub,,0,0,0,,Pardon, maman !
+Dialogue: 0,0:01:22.26,0:01:23.61,Sub,,0,0,0,,Il est parti…
+Dialogue: 0,0:01:23.66,0:01:24.65,Sub,,0,0,0,,Hm.
+Dialogue: 0,0:01:24.71,0:01:26.61,Sub,,0,0,0,,Donc… il reste que moi ?
+Dialogue: 0,0:01:26.81,0:01:30.21,Sub,,0,0,0,,Yàlla rekk moo xam.\N{\c&H33CCFF&\fs52}(Seul Dieu sait)
+Dialogue: 1,0:00:00.05,0:00:01.70,Card,,0,0,0,,{\fad(150,200)}LE LENDEMAIN MATIN
+Dialogue: 1,0:00:40.16,0:00:41.81,Card,,0,0,0,,{\fad(150,200)}LA MÉDINA
+Dialogue: 1,0:00:52.13,0:00:53.57,Phone,,0,0,0,,{\move(422,712,436,702)}Ma femme ❤
+Dialogue: 2,0:01:30.34,0:01:32.74,End,,0,0,0,,{\fad(300,0)}À SUIVRE…\N{\c&H33CCFF&}ÉPISODE 8

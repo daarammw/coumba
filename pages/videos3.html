@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vidéos Coumba 1 à 5</title>
+<meta name="claude:search" content="Cinq scripts de vidéos TikTok animées en 3D avec le personnage Coumba, dialogues en français. Chaque segment de 10 secondes est un prompt complet à copier dans Gemini, avec en wolof ce qu'il sert à faire, quelles photos ajouter, et les sous-titres pour CapCut. Page bordeaux et or, cartes claires.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf4ec,#1c0a15);--ink:light-dark(#22101a,#f7ecef);--berry:#5c0f3c;--gold:#f2b632;--card:light-dark(#fff,#2a1020);--line:light-dark(#ecdccf,#4a2238);--soft:light-dark(#6b4b5c,#d3b8c6);--pre:light-dark(#f6efe6,#14070f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;margin:0}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band>*{max-width:1240px;margin-inline:auto}
+header{background:var(--berry);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero h1{font-size:clamp(34px,6vw,52px);font-weight:800}
+.hero p{font-size:17px;max-width:60ch;color:#f6dce9}
+.hero svg{width:100%;max-height:380px}
+ol.how{margin:18px 0 0;padding-left:22px;color:#fff}ol.how li{margin:6px 0}ol.how b{color:var(--gold)}
+nav{position:sticky;top:0;z-index:5;background:var(--gold);display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px)}
+nav a{flex:none;color:#3b0726;text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:999px;background:#ffffff66}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+.step{margin:0 0 4px;font-weight:700;color:var(--gold);background:var(--berry);display:inline-block;padding:4px 12px;border-radius:999px;font-size:15px}
+h2{font-size:clamp(28px,4.5vw,42px);margin-top:8px}
+.intro{font-size:17px;max-width:75ch;margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-size:22px;color:light-dark(var(--berry),var(--gold))}
+.why,.where{margin:0;font-size:15.5px}
+.why span,.where span{display:block;font-weight:700;font-size:14px;color:var(--soft)}
+.where{background:light-dark(#fff6dc,#3a2410);border-radius:10px;padding:10px 12px}
+pre{margin:0;background:var(--pre);border-radius:10px;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto}
+button{font:600 16px Inter,sans-serif;min-height:48px;border:0;border-radius:12px;cursor:pointer;background:light-dark(#efe2ea,#4a2238);color:var(--ink)}
+button.big{background:var(--berry);color:#fff;font-size:17px}
+button.done{background:#1f7a4a;color:#fff}
+.sub{border-top:1px dashed var(--line);padding-top:10px;display:flex;flex-direction:column;gap:8px}
+.lab{margin:0;font-weight:700;font-size:14px;color:var(--soft)}
+#montage ol{font-size:17px;max-width:75ch}#montage li{margin:8px 0}
+.scene{background:light-dark(#fbeef4,#3a1428);border-radius:12px;padding:12px 14px}.scene p{margin:0}.scene p+p{margin-top:4px;font-size:16.5px}
+.who .lab{margin-bottom:8px}.avs{display:flex;flex-wrap:wrap;gap:12px}
+.av{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px;width:104px}
+.av svg,.av img{width:104px;height:104px;border-radius:16px;object-fit:cover;border:3px solid var(--gold);background:#f7e3b0}
+.av figcaption{font-weight:700;font-size:15px;text-align:center}
+.cast{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin-top:20px}
+.cast .c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.cast .av,.cast .av svg,.cast .av img{width:130px}.cast .av svg,.cast .av img{height:130px}
+.cast label{display:block;text-align:center;font-weight:600;font-size:15px;background:var(--berry);color:#fff;border-radius:12px;padding:12px;cursor:pointer;width:100%}
+.cast input{position:absolute;opacity:0;width:1px;height:1px}.cast input:focus-visible+label{outline:3px solid var(--gold)}
+.cast small{font-size:13px;color:var(--soft);text-align:center}
+footer{background:var(--berry);color:#f6dce9;font-size:15px}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.hero svg{max-height:240px;order:-1}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="av-coumba" viewBox="0 0 100 100"><rect width="100" height="100" fill="#f6d27a"/><path d="M26 38 Q22 80 20 100 H36 Q34 70 36 44Z M74 38 Q78 80 80 100 H64 Q66 70 64 44Z" fill="#141014"/><path d="M18 100 Q22 80 50 76 Q78 80 82 100Z" fill="#161216"/><path d="M42 76 L50 88 L58 76Z" fill="#33262c"/><rect x="44" y="60" width="12" height="18" rx="4" fill="#6b3f24"/><ellipse cx="50" cy="46" rx="19" ry="24" fill="#7f4c2c"/><path d="M30 44 Q31 20 50 19 Q69 20 70 44 Q64 30 50 29 Q36 30 30 44Z" fill="#141014"/><path d="M38 43 Q43 40 47 43 M53 43 Q57 40 62 43" stroke="#141014" stroke-width="2" fill="none"/><ellipse cx="43" cy="48" rx="3.2" ry="1.8" fill="#1b0f0a"/><ellipse cx="57" cy="48" rx="3.2" ry="1.8" fill="#1b0f0a"/><circle cx="52.5" cy="56" r="1" fill="#f2b632"/><path d="M44 62 Q50 60 56 62 Q53 67 50 67 Q47 67 44 62Z" fill="#6e3428"/><circle cx="30" cy="56" r="4" fill="none" stroke="#f2b632" stroke-width="1.8"/><circle cx="70" cy="56" r="4" fill="none" stroke="#f2b632" stroke-width="1.8"/><path d="M42 80 Q50 86 58 80" stroke="#f2b632" stroke-width="1.2" fill="none"/></symbol>
+<symbol id="av-binetou" viewBox="0 0 100 100"><rect width="100" height="100" fill="#e9d5f2"/><path d="M14 100 Q18 76 50 72 Q82 76 86 100Z" fill="#7b2d8e"/><path d="M36 76 Q50 84 64 76" stroke="#f2b632" stroke-width="3" fill="none"/><rect x="44" y="60" width="12" height="16" rx="4" fill="#5a3420"/><ellipse cx="50" cy="50" rx="20" ry="22" fill="#5f3822"/><path d="M28 44 Q26 8 50 4 Q74 8 72 44 Q62 34 50 34 Q38 34 28 44Z" fill="#7b2d8e"/><path d="M32 30 Q50 22 68 30" stroke="#f2b632" stroke-width="2.5" fill="none"/><circle cx="43" cy="50" r="5" fill="none" stroke="#d9a520" stroke-width="1.6"/><circle cx="57" cy="50" r="5" fill="none" stroke="#d9a520" stroke-width="1.6"/><path d="M48 50 H52" stroke="#d9a520" stroke-width="1.4"/><path d="M38 42 L47 44 M53 42 Q57 38 62 41" stroke="#1b0f0a" stroke-width="2" fill="none"/><circle cx="43" cy="50" r="1.5" fill="#1b0f0a"/><circle cx="57" cy="50" r="1.5" fill="#1b0f0a"/><path d="M45 64 Q50 62 55 64" stroke="#3b1a12" stroke-width="2.2" fill="none"/><circle cx="30" cy="56" r="3" fill="#f2b632"/><circle cx="70" cy="56" r="3" fill="#f2b632"/></symbol>
+<symbol id="av-ndeye" viewBox="0 0 100 100"><rect width="100" height="100" fill="#d4dcae"/><path d="M14 100 Q18 76 50 72 Q82 76 86 100Z" fill="#8fb3d9"/><path d="M40 74 L50 90 L60 74Z" fill="#fff"/><rect x="44" y="60" width="12" height="16" rx="4" fill="#a8704a"/><g fill="#a0482a"><circle cx="34" cy="30" r="11"/><circle cx="50" cy="22" r="12"/><circle cx="66" cy="30" r="11"/><circle cx="29" cy="44" r="8"/><circle cx="71" cy="44" r="8"/></g><ellipse cx="50" cy="48" rx="18" ry="22" fill="#b67b52"/><path d="M34 38 Q50 28 66 38 Q60 30 50 30 Q40 30 34 38Z" fill="#a0482a"/><circle cx="43" cy="47" r="4" fill="#fff"/><circle cx="57" cy="47" r="4" fill="#fff"/><circle cx="43" cy="47" r="2" fill="#3a2414"/><circle cx="57" cy="47" r="2" fill="#3a2414"/><g fill="#8a4f2e"><circle cx="38" cy="55" r=".9"/><circle cx="41" cy="57" r=".9"/><circle cx="59" cy="57" r=".9"/><circle cx="62" cy="55" r=".9"/></g><path d="M44 62 Q50 67 56 62" stroke="#6e3428" stroke-width="2" fill="none"/></symbol>
+<symbol id="av-alioune" viewBox="0 0 100 100"><rect width="100" height="100" fill="#cfe3f2"/><path d="M14 100 Q18 76 50 72 Q82 76 86 100Z" fill="#7a1530"/><path d="M42 74 L50 86 L58 74Z" fill="#4a2a18"/><path d="M38 80 Q50 92 62 80" stroke="#f2b632" stroke-width="3" fill="none"/><rect x="44" y="60" width="12" height="16" rx="4" fill="#4a2a18"/><ellipse cx="50" cy="48" rx="18" ry="22" fill="#55311c"/><path d="M32 40 Q33 24 50 23 Q67 24 68 40 Q60 33 50 33 Q40 33 32 40Z" fill="#111"/><rect x="34" y="27" width="32" height="7" rx="3.5" fill="#222"/><circle cx="40" cy="30.5" r="5" fill="#333"/><circle cx="60" cy="30.5" r="5" fill="#333"/><path d="M38 42 L46 41 M54 41 L62 42" stroke="#111" stroke-width="2"/><ellipse cx="43" cy="47" rx="2.6" ry="1.8" fill="#1b0f0a"/><ellipse cx="57" cy="47" rx="2.6" ry="1.8" fill="#1b0f0a"/><path d="M43 59 Q50 56 57 59" stroke="#111" stroke-width="2.4" fill="none"/><path d="M42 63 Q50 70 58 63Z" fill="#fff" stroke="#3b1a12" stroke-width="1"/></symbol>
+<symbol id="av-machine" viewBox="0 0 100 100"><rect width="100" height="100" fill="#d9dccf"/><rect x="14" y="30" width="72" height="46" rx="6" fill="#8b8f86"/><rect x="14" y="30" width="72" height="8" rx="4" fill="#a3a79d"/><circle cx="32" cy="50" r="8" fill="#2ecc71"/><circle cx="68" cy="50" r="8" fill="#c0392b"/><rect x="24" y="64" width="52" height="8" fill="#f4f1e6"/><path d="M26 68 l4 -3 4 5 4 -6 4 6 4 -3 4 3 4 -5 4 4 4 -2 4 2" stroke="#222" stroke-width="1" fill="none"/></symbol>
+</defs></svg><header class="band"><div class="hero"><div>
+<h1>Vidéos Coumba : 1 ba 5</h1>
+<p>Personnages yi ak profil bi pare nañu. Léegi, vidéo yi rekk a des. Dialogues yépp ci <b>français</b> lañu, ngir Sénégal, Côte d'Ivoire, Mali, Guinée ak yeneen réew yépp mën leen a dégg.</p>
+<ol class="how">
+<li>Tànnal benn vidéo ci kaw (Vidéo 1 ba Vidéo 5).</li>
+<li>Ci kaw segment bu nekk, <b>« Li xew ci scène bi »</b> dafay wax ci wolof li xew. Ci suufam, <b>nataalu personnages yi feeñ</b> : seen photo rekk nga war a dugal ci Gemini.</li>
+<li>Ci <b>Segment 1</b> : ubbil Gemini → <b>Créer une vidéo</b> → dugal <b>photo yi kaart bi wax</b> → bës <b>Copier</b> → coller → envoyer.</li>
+<li>Sauvegarder clip bi, te nga def noonu ak <b>Segment 2, 3…</b> ba vidéo bi jeex.</li>
+<li>Boole clips yi ci CapCut (xool ci suuf), te nga publier ak <b>Légende TikTok</b> bi.</li>
+</ol></div>
+<svg viewBox="0 0 300 340" role="img" aria-label="Coumba">
+<defs><linearGradient id="sk" x1="0" x2="1"><stop offset="0" stop-color="#8a5634"/><stop offset="1" stop-color="#6b3f24"/></linearGradient></defs>
+<circle cx="150" cy="170" r="150" fill="#f2b632" opacity=".18"/>
+<path d="M78 120 Q70 250 60 330 L110 330 Q100 230 108 140Z M222 120 Q230 250 240 330 L190 330 Q200 230 192 140Z" fill="#141014"/>
+<path d="M70 340 Q80 262 150 252 Q220 262 230 340Z" fill="#141014"/>
+<path d="M118 262 L150 300 L182 262 Q150 270 118 262Z" fill="#2b2026"/>
+<rect x="133" y="205" width="34" height="56" rx="12" fill="#6b3f24"/>
+<ellipse cx="150" cy="150" rx="58" ry="72" fill="url(#sk)"/>
+<path d="M90 140 Q92 70 150 66 Q208 70 210 140 Q196 96 150 92 Q104 96 90 140Z" fill="#141014"/>
+<path d="M112 136 Q126 126 140 134 M160 134 Q174 126 188 136" stroke="#141014" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M116 150 Q127 143 138 150 Q127 155 116 150Z M162 150 Q173 143 184 150 Q173 155 162 150Z" fill="#1b0f0a"/>
+<path d="M150 152 Q146 172 142 178 Q150 182 158 178" stroke="#4e2c18" stroke-width="3" fill="none"/>
+<circle cx="157" cy="176" r="2.4" fill="#f2b632"/>
+<path d="M132 196 Q150 192 168 196 Q160 210 150 210 Q138 210 132 196Z" fill="#7a3b2e"/>
+<path d="M134 197 Q150 200 168 195" stroke="#5a271e" stroke-width="2" fill="none"/>
+<circle cx="92" cy="176" r="11" fill="none" stroke="#f2b632" stroke-width="4"/><circle cx="208" cy="176" r="11" fill="none" stroke="#f2b632" stroke-width="4"/>
+<path d="M126 262 Q150 280 174 262" stroke="#f2b632" stroke-width="2.5" fill="none"/>
+</svg></div></header>
+<nav class="scroll"><a href="#cast">Personnages</a><a href="#video1">Vidéo 1</a><a href="#video2">Vidéo 2</a><a href="#video3">Vidéo 3</a><a href="#video4">Vidéo 4</a><a href="#video5">Vidéo 5</a><a href="#montage">Montage CapCut</a></nav>
+<section class="band" id="cast"><p class="step">Personnages</p><h2>Dugal sa photo yu personnages yi</h2>
+<p class="intro">Nataal yi ci suuf ay misaal rekk lañu. Bësal <b>« Dugal sa photo »</b> te nga tànn photo bi nga defaroon ci Gemini. Su ko defee, sa photo moo lay feeñ ci segment yépp. Photo yi ci sa téléphone rekk lañuy des : kenn du leen gis.</p>
+<div class="cast"><div class="c"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><input type="file" accept="image/*" id="up-coumba" data-up="coumba"><label for="up-coumba">Dugal sa photo</label></div><div class="c"><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure><input type="file" accept="image/*" id="up-binetou" data-up="binetou"><label for="up-binetou">Dugal sa photo</label></div><div class="c"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure><input type="file" accept="image/*" id="up-ndeye" data-up="ndeye"><label for="up-ndeye">Dugal sa photo</label></div><div class="c"><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure><input type="file" accept="image/*" id="up-alioune" data-up="alioune"><label for="up-alioune">Dugal sa photo</label></div></div></section>
+<section class="band" id="video1"><p class="step">Vidéo 1</p><h2>Vidéo 1 – « Sa mère me fait passer un interrogatoire »</h2><p class="intro">Durée : <b>≈ 1 min 20 (8 segments)</b>. Prompt bu nekk dafa mat : personnage, décor ak dialogue lépp a ngi ci biir. Dangay copier, coller, envoyer, segment bu nekk ci kanam beneen. </p><div class="grid"><article class="card"><h3>Légende TikTok (texte bi ngay bind bu ngay publier)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii du Gemini. Lii ci TikTok lay dem, bu ngay publier vidéo bi.</p>
+<p class="where"><span>Fan laa koy coller ?</span> TikTok → <b>Publier</b> → Légende</p>
+<pre id="p1">Première rencontre avec sa mère… elle croyait me piéger 😭💅🏾 #coumba #pourtoi #afrique #senegal #cotedivoire #bellefamille #humour #storytime</pre><button class="big" data-c="p1">Copier</button></article><article class="card"><h3>Texte bi ci kaw clip bu jëkk bi (hook)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii nga koy bind ci CapCut ci kaw clip bu jëkk bi, ngir nit ñi bëgg a xool ba mu jeex.</p>
+<p class="where"><span>Fan laa koy coller ?</span> CapCut → <b>Texte</b> → ajouter → coller</p>
+<pre id="p2">Quand sa mère te teste dès le premier jour 👀</pre><button class="big" data-c="p2">Copier</button></article><article class="card"><h3>Segment 1  ·  0–10 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba toog na ci salon bi, kaas bissap ci loxoom. Yaay Binetou, yaayu xaritam, nuyu na ko, di ko xool ak suspicion.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 1. Li ñuy wax ci biir : <i>Alors c&#x27;est toi, Coumba. Assieds-toi bien, ma fille.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Yaay Binetou</b> → coller prompt bi → envoyer</p>
+<pre id="p3">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – YAAY BINETOU: a 58-year-old Senegalese mother in a stylized 3D life-simulation video game style. Dark brown skin, round face, small gold-rimmed glasses on her nose, suspicious narrowed eyes, pursed lips. Wears a large bright purple and gold bazin boubou with a matching tall head wrap. Heavy gold earrings. Personality: dramatic, nosy, judgmental, raises one eyebrow often.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Medium shot. Coumba sits very straight on the sofa, legs crossed, holding a glass of bissap. She looks at the camera with a small confident smirk, then turns calmly toward the mother sitting opposite her.
+
+DIALOGUE (the characters speak clear, natural French):
+Yaay Binetou: &quot;Alors c&#x27;est toi, Coumba. Assieds-toi bien, ma fille.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Yaay Binetou = older female voice, dramatic, French with a strong Senegalese accent.</pre><button class="big" data-c="p3">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s3">Alors c&#x27;est toi, Coumba. Assieds-toi bien, ma fille.</pre><button data-c="s3">Copier sous-titres</button></div></article><article class="card"><h3>Segment 2  ·  10–20 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Yaay Binetou dafa jege, benn sourcil yékkatiku, di laaj Coumba ndax mën na togg thiéboudienne bu dëgg.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 2. Li ñuy wax ci biir : <i>Tu sais cuisiner le thiéboudienne ? Le vrai, hein. Pas celui des restaurants.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Yaay Binetou</b> → coller prompt bi → envoyer</p>
+<pre id="p4">CHARACTER – YAAY BINETOU: a 58-year-old Senegalese mother in a stylized 3D life-simulation video game style. Dark brown skin, round face, small gold-rimmed glasses on her nose, suspicious narrowed eyes, pursed lips. Wears a large bright purple and gold bazin boubou with a matching tall head wrap. Heavy gold earrings. Personality: dramatic, nosy, judgmental, raises one eyebrow often.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Close-up of Yaay Binetou. She leans forward slowly, one eyebrow raised, staring suspiciously.
+
+DIALOGUE (the characters speak clear, natural French):
+Yaay Binetou: &quot;Tu sais cuisiner le thiéboudienne ? Le vrai, hein. Pas celui des restaurants.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Yaay Binetou = older female voice, dramatic, French with a strong Senegalese accent.</pre><button class="big" data-c="p4">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s4">Tu sais cuisiner le thiéboudienne ? Le vrai, hein. Pas celui des restaurants.</pre><button data-c="s4">Copier sous-titres</button></div></article><article class="card"><h3>Segment 3  ·  20–30 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba naan na bissap bi ndànk, teg kaas bi, daldi tontu ne ci keuram, ñaar ñooy raxas ndab yi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 3. Li ñuy wax ci biir : <i>Je sais le cuisiner. Mais chez moi, on fait la vaisselle à deux.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p5">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Close-up of Coumba. She takes a slow sip of bissap, puts the glass down, then smiles calmly.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Je sais le cuisiner. Mais chez moi, on fait la vaisselle à deux.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p5">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s5">Je sais le cuisiner. Mais chez moi, on fait la vaisselle à deux.</pre><button data-c="s5">Copier sous-titres</button></div></article><article class="card"><h3>Segment 4  ·  30–40 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Yaay Binetou dafa jommi : loxo ci dënnam, lunettes yi wàcc. Mu laaj Coumba fan lay liggéey.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 4. Li ñuy wax ci biir : <i>Astaghfirullah… À deux ?! Et tu travailles où, toi ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Yaay Binetou</b> → coller prompt bi → envoyer</p>
+<pre id="p6">CHARACTER – YAAY BINETOU: a 58-year-old Senegalese mother in a stylized 3D life-simulation video game style. Dark brown skin, round face, small gold-rimmed glasses on her nose, suspicious narrowed eyes, pursed lips. Wears a large bright purple and gold bazin boubou with a matching tall head wrap. Heavy gold earrings. Personality: dramatic, nosy, judgmental, raises one eyebrow often.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Close-up of Yaay Binetou, shocked. She puts her hand on her chest dramatically, mouth open, glasses sliding down her nose.
+
+DIALOGUE (the characters speak clear, natural French):
+Yaay Binetou: &quot;Astaghfirullah… À deux ?! Et tu travailles où, toi ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Yaay Binetou = older female voice, dramatic, French with a strong Senegalese accent.</pre><button class="big" data-c="p6">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s6">Astaghfirullah… À deux ?! Et tu travailles où, toi ?</pre><button data-c="s6">Copier sous-titres</button></div></article><article class="card"><h3>Segment 5  ·  40–50 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba noppalu na, sànni benn ci ay tresseem ginnaaw, daldi wax ne directrice financière la, te moo lay fey sëy bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 5. Li ñuy wax ci biir : <i>Je suis directrice financière. C&#x27;est moi qui vais payer le mariage, en fait.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p7">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Medium close-up of Coumba, relaxed. She flicks one box braid over her shoulder.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Je suis directrice financière. C&#x27;est moi qui vais payer le mariage, en fait.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p7">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s7">Je suis directrice financière. C&#x27;est moi qui vais payer le mariage, en fait.</pre><button data-c="s7">Copier sous-titres</button></div></article><article class="card"><h3>Segment 6  ·  50–60 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Yaay Binetou soppi na xar-kanam bi : mu ngi ree bu baax, di jox Coumba fataya ak bissap.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 6. Li ñuy wax ci biir : <i>Ma fille… Prends une fataya. Tu veux encore du bissap ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Yaay Binetou</b> → coller prompt bi → envoyer</p>
+<pre id="p8">CHARACTER – YAAY BINETOU: a 58-year-old Senegalese mother in a stylized 3D life-simulation video game style. Dark brown skin, round face, small gold-rimmed glasses on her nose, suspicious narrowed eyes, pursed lips. Wears a large bright purple and gold bazin boubou with a matching tall head wrap. Heavy gold earrings. Personality: dramatic, nosy, judgmental, raises one eyebrow often.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Close-up of Yaay Binetou. Her face slowly changes from suspicious to a huge fake sweet smile, she pushes the plate of fataya toward the camera.
+
+DIALOGUE (the characters speak clear, natural French):
+Yaay Binetou: &quot;Ma fille… Prends une fataya. Tu veux encore du bissap ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Yaay Binetou = older female voice, dramatic, French with a strong Senegalese accent.</pre><button class="big" data-c="p8">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s8">Ma fille… Prends une fataya. Tu veux encore du bissap ?</pre><button data-c="s8">Copier sous-titres</button></div></article><article class="card"><h3>Segment 7  ·  60–70 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ñoom ñaar ñépp ñu ngi feeñ. Yaay Binetou dafa jege, di déey : ndax Coumba am na rakk bu jigéen ngir doomam bu ñaareel ?</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="binetou"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-binetou"/></svg><figcaption>Yaay Binetou</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 7. Li ñuy wax ci biir : <i>Et… tu as une petite sœur célibataire ? Pour mon deuxième fils ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Yaay Binetou</b> → coller prompt bi → envoyer</p>
+<pre id="p9">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – YAAY BINETOU: a 58-year-old Senegalese mother in a stylized 3D life-simulation video game style. Dark brown skin, round face, small gold-rimmed glasses on her nose, suspicious narrowed eyes, pursed lips. Wears a large bright purple and gold bazin boubou with a matching tall head wrap. Heavy gold earrings. Personality: dramatic, nosy, judgmental, raises one eyebrow often.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Two-shot of both women. Coumba raises one eyebrow, still smirking. The mother leans in close and whispers.
+
+DIALOGUE (the characters speak clear, natural French):
+Yaay Binetou: &quot;Et… tu as une petite sœur célibataire ? Pour mon deuxième fils ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Yaay Binetou = older female voice, dramatic, French with a strong Senegalese accent.</pre><button class="big" data-c="p9">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s9">Et… tu as une petite sœur célibataire ? Pour mon deuxième fils ?</pre><button data-c="s9">Copier sous-titres</button></div></article><article class="card"><h3>Segment 8  ·  70–80 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Gros plan ci Coumba : mu xool caméra bi, ree tuuti, daldi wax punchline bi. Mooy njeexitalu vidéo bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 8. Li ñuy wax ci biir : <i>Ça dépend. Elle aussi, elle fait la vaisselle à deux.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p10">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A Dakar family living room, beige walls, gold-framed family photos, a big carved wooden sofa with cream cushions, a low table with a tray of glasses of red bissap juice and a plate of fried fataya pastries, afternoon light through lace curtains.
+
+SHOT: Slow push-in to an extreme close-up of Coumba&#x27;s face. She looks directly into the camera with a confident half-smile and one raised eyebrow.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Ça dépend. Elle aussi, elle fait la vaisselle à deux.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.
+End on Coumba&#x27;s smirk, hold for one second.</pre><button class="big" data-c="p10">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s10">Ça dépend. Elle aussi, elle fait la vaisselle à deux.</pre><button data-c="s10">Copier sous-titres</button></div></article></div></section>
+<section class="band" id="video2"><p class="step">Vidéo 2</p><h2>Vidéo 2 – « Détecteur de mensonges avec ma meilleure amie »</h2><p class="intro">Durée : <b>≈ 1 min (6 segments)</b>. Prompt bu nekk dafa mat : personnage, décor ak dialogue lépp a ngi ci biir. Dangay copier, coller, envoyer, segment bu nekk ci kanam beneen. Segment 4 du ko dugal benn photo : machine bi rekk la.</p><div class="grid"><article class="card"><h3>Légende TikTok (texte bi ngay bind bu ngay publier)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii du Gemini. Lii ci TikTok lay dem, bu ngay publier vidéo bi.</p>
+<p class="where"><span>Fan laa koy coller ?</span> TikTok → <b>Publier</b> → Légende</p>
+<pre id="p11">Vérité ou mensonge ??? Elle a cru que la machine plaisantait 😭 #coumba #ndeye #pourtoi #afrique #humour #verite #detecteurdemensonge</pre><button class="big" data-c="p11">Copier</button></article><article class="card"><h3>Texte bi ci kaw clip bu jëkk bi (hook)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii nga koy bind ci CapCut ci kaw clip bu jëkk bi, ngir nit ñi bëgg a xool ba mu jeex.</p>
+<p class="where"><span>Fan laa koy coller ?</span> CapCut → <b>Texte</b> → ajouter → coller</p>
+<pre id="p12">J&#x27;ai mis ma meilleure amie au détecteur de mensonges 😳</pre><button class="big" data-c="p12">Copier</button></article><article class="card"><h3>Segment 1  ·  0–10 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba toog na ginnaaw taabal bi, loxo yi tëj, di xool caméra bi. Mu ne Ndèye : machine bi du fen.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 1. Li ñuy wax ci biir : <i>Ndèye. Une seule règle : la machine ne ment jamais. Toi, si.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p13">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Coumba sitting behind the table, arms crossed, calm, staring at the camera with a slight smirk.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Ndèye. Une seule règle : la machine ne ment jamais. Toi, si.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p13">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s13">Ndèye. Une seule règle : la machine ne ment jamais. Toi, si.</pre><button data-c="s13">Copier sous-titres</button></div></article><article class="card"><h3>Segment 2  ·  10–20 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye am na ay capteurs ci baaraamam, di ree ak tiitaange, bët yi di wër. Mu ne amul dara lu muy nëbb.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 2. Li ñuy wax ci biir : <i>Vas-y, pose tes questions. Je n&#x27;ai rien à cacher, moi !</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p14">CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Ndèye with sensor clips on her fingers, smiling nervously, eyes darting left and right.
+
+DIALOGUE (the characters speak clear, natural French):
+Ndèye: &quot;Vas-y, pose tes questions. Je n&#x27;ai rien à cacher, moi !&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p14">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s14">Vas-y, pose tes questions. Je n&#x27;ai rien à cacher, moi !</pre><button data-c="s14">Copier sous-titres</button></div></article><article class="card"><h3>Segment 3  ·  20–30 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba laaj na Ndèye ndax jël na ay jaaroom yu wurus te laajul. Ndèye ree, ne « Jamais ! ».</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 3. Li ñuy wax ci biir : <i>Tu as déjà pris mes boucles d&#x27;oreilles en or sans demander ? / Jamais !</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p15">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Coumba asking slowly, then cut to Ndèye answering with a big fake confident smile.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Tu as déjà pris mes boucles d&#x27;oreilles en or sans demander ?&quot;
+Ndèye: &quot;Jamais !&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone, Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p15">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s15">Tu as déjà pris mes boucles d&#x27;oreilles en or sans demander ?
+Jamais !</pre><button data-c="s15">Copier sous-titres</button></div></article><article class="card"><h3>Segment 4  ·  30–40 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Machine bi rekk : aiguilles yi di yëngu bu bare, lampe bu xonq bi di taal, mu wax « Mensonge ».</p></div><div class="who"><p class="lab">Amul personnage ci scène bi — machine bi rekk. <b>Bul dugal benn photo.</b></p><div class="avs"><figure class="av" data-ch="machine"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-machine"/></svg><figcaption>Machine bi</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 4.</p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → <b>bul dugal photo</b> → coller prompt bi → envoyer</p>
+<pre id="p16">SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Extreme close-up of the lie detector machine. The needles start shaking wildly, the red light turns on and blinks, a loud buzzer sounds. A robotic voice says in French: &quot;Mensonge.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+Audio: machine buzzer and robotic voice only.</pre><button class="big" data-c="p16">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s16">Mensonge.</pre><button data-c="s16">Copier sous-titres</button></div></article><article class="card"><h3>Segment 5  ·  40–50 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye dafa jommi, gëmmiñ bi ubbeeku. Mu ree ak tiitaange, ne machine bi dafa yàqu.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 5. Li ñuy wax ci biir : <i>Attends… elle est cassée ta machine, non ?!</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p17">CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Ndèye. Her face freezes, eyes wide open, mouth open in shock, then she laughs nervously.
+
+DIALOGUE (the characters speak clear, natural French):
+Ndèye: &quot;Attends… elle est cassée ta machine, non ?!&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p17">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s17">Attends… elle est cassée ta machine, non ?!</pre><button data-c="s17">Copier sous-titres</button></div></article><article class="card"><h3>Segment 6  ·  50–60 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba ngi laal jaaroom bu wurus ndànk, xool caméra bi, laaj Ndèye fan la nekkoon samedi… ak ex-am. Mooy njeexitalu vidéo bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 6. Li ñuy wax ci biir : <i>Question suivante. Tu étais où samedi… avec mon ex ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p18">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Slow push-in on Coumba. She leans back, slowly touches her gold hoop earring, and looks into the camera.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Question suivante. Tu étais où samedi… avec mon ex ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.
+End on Coumba&#x27;s raised eyebrow, hold for one second.</pre><button class="big" data-c="p18">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s18">Question suivante. Tu étais où samedi… avec mon ex ?</pre><button data-c="s18">Copier sous-titres</button></div></article></div></section>
+<section class="band" id="video3"><p class="step">Vidéo 3</p><h2>Vidéo 3 – « Il voulait me draguer au resto »</h2><p class="intro">Durée : <b>≈ 1 min 10 (7 segments)</b>. Prompt bu nekk dafa mat : personnage, décor ak dialogue lépp a ngi ci biir. Dangay copier, coller, envoyer, segment bu nekk ci kanam beneen. </p><div class="grid"><article class="card"><h3>Légende TikTok (texte bi ngay bind bu ngay publier)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii du Gemini. Lii ci TikTok lay dem, bu ngay publier vidéo bi.</p>
+<p class="where"><span>Fan laa koy coller ?</span> TikTok → <b>Publier</b> → Légende</p>
+<pre id="p19">Il croyait que j&#x27;allais tomber pour sa chaîne en or 😭💅🏾 #coumba #pourtoi #afrique #humour #rendezvous #storytime</pre><button class="big" data-c="p19">Copier</button></article><article class="card"><h3>Texte bi ci kaw clip bu jëkk bi (hook)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii nga koy bind ci CapCut ci kaw clip bu jëkk bi, ngir nit ñi bëgg a xool ba mu jeex.</p>
+<p class="where"><span>Fan laa koy coller ?</span> CapCut → <b>Texte</b> → ajouter → coller</p>
+<pre id="p20">Premier rendez-vous avec un mec trop sûr de lui…</pre><button class="big" data-c="p20">Copier</button></article><article class="card"><h3>Segment 1  ·  0–10 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba ak Alioune ci terrasse bu restaurant ci Corniche bi, ci ngoon. Alioune wàcce na lunettes yi, di wone chaîne bu wurusam.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 1. Li ñuy wax ci biir : <i>Bébé, regarde bien la chaîne. Elle coûte plus cher que ton salaire.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p21">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Two-shot. Alioune leans back in his chair, lowers his sunglasses and winks at Coumba. Coumba stares at him, unimpressed.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Bébé, regarde bien la chaîne. Elle coûte plus cher que ton salaire.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p21">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s21">Bébé, regarde bien la chaîne. Elle coûte plus cher que ton salaire.</pre><button data-c="s21">Copier sous-titres</button></div></article><article class="card"><h3>Segment 2  ·  10–20 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba wengal na boppam, ree tuuti, laaj Alioune ndax xam na ñaata lay gañ.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 2. Li ñuy wax ci biir : <i>Mon salaire ? Tu sais combien je gagne, toi ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p22">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Close-up of Coumba. She tilts her head and gives a tiny sarcastic smile.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Mon salaire ? Tu sais combien je gagne, toi ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p22">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s22">Mon salaire ? Tu sais combien je gagne, toi ?</pre><button data-c="s22">Copier sous-titres</button></div></article><article class="card"><h3>Segment 3  ·  20–30 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Alioune ree na bu kawe, di wone montre bu mag bi. Mu ne Coumba du liggéeyati mukk.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 3. Li ñuy wax ci biir : <i>Pas besoin ! Avec moi, tu ne vas plus jamais travailler, ma reine.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p23">CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Close-up of Alioune. He laughs loudly and shows off his big watch.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Pas besoin ! Avec moi, tu ne vas plus jamais travailler, ma reine.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p23">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s23">Pas besoin ! Avec moi, tu ne vas plus jamais travailler, ma reine.</pre><button data-c="s23">Copier sous-titres</button></div></article><article class="card"><h3>Segment 4  ·  30–40 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Serveur bi teg na facture bi ci taabal bi. Ree bu Alioune bi dafa jeex, mu tàmbali di seet ay pocheem.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 4. Li ñuy wax ci biir : <i>Euh… attends, mon portefeuille est resté dans la voiture.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p24">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: A waiter&#x27;s hand puts the bill on the table between them. Alioune looks at it, his smile slowly disappears, he starts patting his pockets.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Euh… attends, mon portefeuille est resté dans la voiture.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p24">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s24">Euh… attends, mon portefeuille est resté dans la voiture.</pre><button data-c="s24">Copier sous-titres</button></div></article><article class="card"><h3>Segment 5  ·  40–50 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba jël na facture bi ak ñaari baaraam, jàng ko, daldi ne Alioune ñëw na ak tànkam.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 5. Li ñuy wax ci biir : <i>Quelle voiture ? Tu es venu à pied.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p25">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Close-up of Coumba, calm. She picks up the bill with two fingers and reads it.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Quelle voiture ? Tu es venu à pied.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p25">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s25">Quelle voiture ? Tu es venu à pied.</pre><button data-c="s25">Copier sous-titres</button></div></article><article class="card"><h3>Segment 6  ·  50–60 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Alioune ngi tooy ak tiitaange. Mu summi chaîne bi, teg ko ci taabal bi ngir garantie.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 6. Li ñuy wax ci biir : <i>Prends la chaîne en garantie, je reviens !</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p26">CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Close-up of Alioune, sweating, eyes wide. He pulls the gold chain off his neck and puts it on the table.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Prends la chaîne en garantie, je reviens !&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p26">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s26">Prends la chaîne en garantie, je reviens !</pre><button data-c="s26">Copier sous-titres</button></div></article><article class="card"><h3>Segment 7  ·  60–70 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Peinture bu wurus bu chaîne bi di dindiku. Coumba xool caméra bi, daldi wax punchline bi. Mooy njeexitalu vidéo bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 7. Li ñuy wax ci biir : <i>Elle déteint, ta chaîne. Comme tes promesses.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p27">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A chic restaurant terrace on the Corniche in Dakar at sunset, the ocean in the background, a small round table with a white tablecloth, two glasses of juice, candles, warm orange light.
+
+SHOT: Close-up of the chain on the table, its gold paint is peeling off. Then slow push-in on Coumba looking into the camera, unbothered.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Elle déteint, ta chaîne. Comme tes promesses.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.
+End on Coumba&#x27;s smirk, hold for one second.</pre><button class="big" data-c="p27">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s27">Elle déteint, ta chaîne. Comme tes promesses.</pre><button data-c="s27">Copier sous-titres</button></div></article></div></section>
+<section class="band" id="video4"><p class="step">Vidéo 4</p><h2>Vidéo 4 – « Il est revenu avec des fleurs… et une facture »</h2><p class="intro">Durée : <b>≈ 1 min 10 (7 segments)</b>. Prompt bu nekk dafa mat : personnage, décor ak dialogue lépp a ngi ci biir. Dangay copier, coller, envoyer, segment bu nekk ci kanam beneen. Suite bu Vidéo 3 la : Alioune moo dellusi, kon doo soxla beneen photo.</p><div class="grid"><article class="card"><h3>Légende TikTok (texte bi ngay bind bu ngay publier)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii du Gemini. Lii ci TikTok lay dem, bu ngay publier vidéo bi.</p>
+<p class="where"><span>Fan laa koy coller ?</span> TikTok → <b>Publier</b> → Légende</p>
+<pre id="p28">Il est revenu… mais pas comme je pensais 😭💐 #coumba #alioune #pourtoi #afrique #humour #storytime #partie2</pre><button class="big" data-c="p28">Copier</button></article><article class="card"><h3>Texte bi ci kaw clip bu jëkk bi (hook)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii nga koy bind ci CapCut ci kaw clip bu jëkk bi, ngir nit ñi bëgg a xool ba mu jeex.</p>
+<p class="where"><span>Fan laa koy coller ?</span> CapCut → <b>Texte</b> → ajouter → coller</p>
+<pre id="p29">Il est revenu avec des fleurs… 💐</pre><button class="big" data-c="p29">Copier</button></article><article class="card"><h3>Segment 1  ·  0–10 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba ngi liggéey ci biroom, ci ordinateur bi. Alioune ubbi bunt bi, dugg ak ay fleurs yu xonq ci ginnaawam.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 1. Li ñuy wax ci biir : <i>Coumba ! Je suis revenu, comme promis.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p30">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Medium shot. Coumba works on her laptop at her desk. The door opens and Alioune walks in proudly holding a big bouquet of red roses behind his back.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Coumba ! Je suis revenu, comme promis.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p30">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s30">Coumba ! Je suis revenu, comme promis.</pre><button data-c="s30">Copier sous-titres</button></div></article><article class="card"><h3>Segment 2  ·  10–20 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba du ko xool, di bind rekk. Mu yékkati bëtam ndànk, ne Alioune ñetti ayubés la def.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 2. Li ñuy wax ci biir : <i>Trois semaines plus tard. Tu es revenu à pied, encore ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p31">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Close-up of Coumba. She keeps typing without looking up, then slowly raises her eyes.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Trois semaines plus tard. Tu es revenu à pied, encore ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p31">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s31">Trois semaines plus tard. Tu es revenu à pied, encore ?</pre><button data-c="s31">Copier sous-titres</button></div></article><article class="card"><h3>Segment 3  ·  20–30 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Alioune ngi ree, di wone fleurs yi ak benn enveloppe bu weex. Mu ne am na xaalis léegi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 3. Li ñuy wax ci biir : <i>Cette fois, j&#x27;ai de l&#x27;argent. Regarde : des fleurs, et une enveloppe.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p32">CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Close-up of Alioune, big proud grin. He shows the bouquet of roses and a white envelope.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;Cette fois, j&#x27;ai de l&#x27;argent. Regarde : des fleurs, et une enveloppe.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p32">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s32">Cette fois, j&#x27;ai de l&#x27;argent. Regarde : des fleurs, et une enveloppe.</pre><button data-c="s32">Copier sous-titres</button></div></article><article class="card"><h3>Segment 4  ·  30–40 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba ubbi na enveloppe bi, génne benn kayit, jàng ko : facture la, te ci turu Coumba la nekk.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 4. Li ñuy wax ci biir : <i>C&#x27;est une facture… À mon nom ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p33">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Close-up of Coumba. She opens the envelope slowly, takes out a paper, reads it, and raises one eyebrow.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;C&#x27;est une facture… À mon nom ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p33">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s33">C&#x27;est une facture… À mon nom ?</pre><button data-c="s33">Copier sous-titres</button></div></article><article class="card"><h3>Segment 5  ·  40–50 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ree bu Alioune bi jeex na, mu di wiccax ginnaaw boppam. Mu ne Coumba mu fey, dina ko delloo altine.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="alioune"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-alioune"/></svg><figcaption>Alioune</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 5. Li ñuy wax ci biir : <i>C&#x27;est pour les fleurs… Tu avances, et je te rembourse lundi.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Alioune</b> → coller prompt bi → envoyer</p>
+<pre id="p34">CHARACTER – ALIOUNE: a 29-year-old Senegalese man in a stylized 3D life-simulation video game style. Dark skin, short fade haircut with a sharp line-up, thin moustache, overconfident grin. Wears a shiny burgundy shirt half-open, a big gold chain, sunglasses pushed on top of his head, a large flashy watch. Personality: show-off, thinks he is irresistible.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Close-up of Alioune, his smile disappears, he scratches the back of his head nervously.
+
+DIALOGUE (the characters speak clear, natural French):
+Alioune: &quot;C&#x27;est pour les fleurs… Tu avances, et je te rembourse lundi.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Alioune = young male voice, loud and overconfident, French with a Senegalese accent.</pre><button class="big" data-c="p34">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s34">C&#x27;est pour les fleurs… Tu avances, et je te rembourse lundi.</pre><button data-c="s34">Copier sous-titres</button></div></article><article class="card"><h3>Segment 6  ·  50–60 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba jël na téléphone bu biro bi, woo sécurité, te mu ngi xool Alioune.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 6. Li ñuy wax ci biir : <i>Sécurité ? Il y a un monsieur avec des fleurs à rembourser.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p35">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Close-up of Coumba. Calm, she picks up the desk phone and speaks into it while looking at Alioune.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Sécurité ? Il y a un monsieur avec des fleurs à rembourser.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p35">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s35">Sécurité ? Il y a un monsieur avec des fleurs à rembourser.</pre><button data-c="s35">Copier sous-titres</button></div></article><article class="card"><h3>Segment 7  ·  60–70 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba xeeñ na benn fleur, xool caméra bi : fleurs yi mu denc leen, Alioune ñu génne ko. Mooy njeexitalu vidéo bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 7. Li ñuy wax ci biir : <i>Les fleurs, je les garde. Le monsieur, vous pouvez le raccompagner.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p36">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A modern bright office on a high floor of a business tower in Dakar, big glass windows with a city view, a white desk with a laptop, a phone and a green plant, Coumba&#x27;s name plate on the desk.
+
+SHOT: Slow push-in to an extreme close-up of Coumba. She smells one rose, then looks directly into the camera with a confident half-smile.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Les fleurs, je les garde. Le monsieur, vous pouvez le raccompagner.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.
+End on Coumba&#x27;s smirk, hold for one second.</pre><button class="big" data-c="p36">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s36">Les fleurs, je les garde. Le monsieur, vous pouvez le raccompagner.</pre><button data-c="s36">Copier sous-titres</button></div></article></div></section>
+<section class="band" id="video5"><p class="step">Vidéo 5</p><h2>Vidéo 5 – « Détecteur de mensonges : Partie 2 »</h2><p class="intro">Durée : <b>≈ 1 min 10 (7 segments)</b>. Prompt bu nekk dafa mat : personnage, décor ak dialogue lépp a ngi ci biir. Dangay copier, coller, envoyer, segment bu nekk ci kanam beneen. Suite bu Vidéo 2 la : décor bi ak Ndèye ñoo dellusi. Segments 2 ak 6 du ñu dugal benn photo : machine bi rekk la.</p><div class="grid"><article class="card"><h3>Légende TikTok (texte bi ngay bind bu ngay publier)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii du Gemini. Lii ci TikTok lay dem, bu ngay publier vidéo bi.</p>
+<p class="where"><span>Fan laa koy coller ?</span> TikTok → <b>Publier</b> → Légende</p>
+<pre id="p37">Vérité ou mensonge – PARTIE 2 😳 Elle pensait s&#x27;en sortir… #coumba #ndeye #pourtoi #afrique #humour #verite #partie2</pre><button class="big" data-c="p37">Copier</button></article><article class="card"><h3>Texte bi ci kaw clip bu jëkk bi (hook)</h3>
+<p class="why"><span>Lii lan la ?</span> Lii nga koy bind ci CapCut ci kaw clip bu jëkk bi, ngir nit ñi bëgg a xool ba mu jeex.</p>
+<p class="where"><span>Fan laa koy coller ?</span> CapCut → <b>Texte</b> → ajouter → coller</p>
+<pre id="p38">Partie 2 : où était Ndèye samedi ? 👀</pre><button class="big" data-c="p38">Copier</button></article><article class="card"><h3>Segment 1  ·  0–10 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye ngi tooy ak tiitaange, capteurs yi ci baaraamam. Mu ne samedi ci kër gi la nekkoon, moom rekk.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 1. Li ñuy wax ci biir : <i>Samedi ? J&#x27;étais… à la maison. Toute seule.</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p39">CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Ndèye with sensor clips on her fingers, sweating, forced smile, eyes looking away.
+
+DIALOGUE (the characters speak clear, natural French):
+Ndèye: &quot;Samedi ? J&#x27;étais… à la maison. Toute seule.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p39">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s39">Samedi ? J&#x27;étais… à la maison. Toute seule.</pre><button data-c="s39">Copier sous-titres</button></div></article><article class="card"><h3>Segment 2  ·  10–20 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Machine bi rekk : aiguilles yi di yëngu, lampe bu xonq bi di taal, mu wax « Mensonge ».</p></div><div class="who"><p class="lab">Amul personnage ci scène bi — machine bi rekk. <b>Bul dugal benn photo.</b></p><div class="avs"><figure class="av" data-ch="machine"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-machine"/></svg><figcaption>Machine bi</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 2.</p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → <b>bul dugal photo</b> → coller prompt bi → envoyer</p>
+<pre id="p40">SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Extreme close-up of the lie detector machine. The needles shake wildly, the red light blinks, a loud buzzer sounds. A robotic voice says in French: &quot;Mensonge.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+Audio: machine buzzer and robotic voice only.</pre><button class="big" data-c="p40">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s40">Mensonge.</pre><button data-c="s40">Copier sous-titres</button></div></article><article class="card"><h3>Segment 3  ·  20–30 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye dafa tiit, di yëngal ay loxoom. Mu ne gis na ko rekk ci supermarché.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 3. Li ñuy wax ci biir : <i>D&#x27;accord, d&#x27;accord ! Je l&#x27;ai croisé au supermarché, c&#x27;est tout !</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p41">CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Ndèye, panicking, waving both hands.
+
+DIALOGUE (the characters speak clear, natural French):
+Ndèye: &quot;D&#x27;accord, d&#x27;accord ! Je l&#x27;ai croisé au supermarché, c&#x27;est tout !&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p41">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s41">D&#x27;accord, d&#x27;accord ! Je l&#x27;ai croisé au supermarché, c&#x27;est tout !</pre><button data-c="s41">Copier sous-titres</button></div></article><article class="card"><h3>Segment 4  ·  30–40 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Coumba génne na téléphoneem, wone ecran bi : message bu wax « Merci pour le gâteau, Ndèye ».</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 4. Li ñuy wax ci biir : <i>Alors pourquoi il m&#x27;écrit : « Merci pour le gâteau, Ndèye » ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba</b> → coller prompt bi → envoyer</p>
+<pre id="p42">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Coumba. She slowly takes out her phone, turns the screen toward the camera, eyes narrowed.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Alors pourquoi il m&#x27;écrit : « Merci pour le gâteau, Ndèye » ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.</pre><button class="big" data-c="p42">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s42">Alors pourquoi il m&#x27;écrit : « Merci pour le gâteau, Ndèye » ?</pre><button data-c="s42">Copier sous-titres</button></div></article><article class="card"><h3>Segment 5  ·  40–50 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye bët yi yaatu, mu wann, daldi wax bu gaaw : anniversaire la woon, ñu ngi xarit rekk.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 5. Li ñuy wax ci biir : <i>Parce que… c&#x27;était son anniversaire ! On est juste amis !</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p43">CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Close-up of Ndèye. Her eyes go wide, she swallows hard, then talks very fast.
+
+DIALOGUE (the characters speak clear, natural French):
+Ndèye: &quot;Parce que… c&#x27;était son anniversaire ! On est juste amis !&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Ndèye = young female voice, high-pitched and nervous, French with a Senegalese accent.</pre><button class="big" data-c="p43">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s43">Parce que… c&#x27;était son anniversaire ! On est juste amis !</pre><button data-c="s43">Copier sous-titres</button></div></article><article class="card"><h3>Segment 6  ·  50–60 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Machine bi rekk : aiguilles yi noppi, lampe bu wert bi taal, mu wax « Vérité ».</p></div><div class="who"><p class="lab">Amul personnage ci scène bi — machine bi rekk. <b>Bul dugal benn photo.</b></p><div class="avs"><figure class="av" data-ch="machine"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-machine"/></svg><figcaption>Machine bi</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 6.</p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → <b>bul dugal photo</b> → coller prompt bi → envoyer</p>
+<pre id="p44">SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Extreme close-up of the lie detector machine. The needles stay calm, the green light turns on, a soft ding sounds. A robotic voice says in French: &quot;Vérité.&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+Audio: soft ding and robotic voice only.</pre><button class="big" data-c="p44">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s44">Vérité.</pre><button data-c="s44">Copier sous-titres</button></div></article><article class="card"><h3>Segment 7  ·  60–70 s</h3><div class="scene"><p class="lab">Li xew ci scène bi</p><p>Ndèye noppalu na… waaye mu ngi sol ay jaaroo yu wurus. Coumba jege, xool jaaroo yi. Ndèye muur ay noppam ak ay loxoom. Mooy njeexitalu vidéo bi.</p></div><div class="who"><p class="lab">Personnages yi feeñ ci scène bi — dugal seen photo ci Gemini :</p><div class="avs"><figure class="av" data-ch="coumba"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-coumba"/></svg><figcaption>Coumba</figcaption></figure><figure class="av" data-ch="ndeye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#av-ndeye"/></svg><figcaption>Ndèye</figcaption></figure></div></div>
+<p class="why"><span>Lii lan la ?</span> Lii mooy <b>prompt bi ngay coller ci Gemini</b> ngir defar clip bu 7. Li ñuy wax ci biir : <i>Dernière question. C&#x27;est mes boucles d&#x27;oreilles que tu portais à son anniversaire ?</i></p>
+<p class="where"><span>Fan laa koy coller ?</span> Gemini → <b>Créer une vidéo</b> → dugal <b>photo Coumba + photo Ndèye</b> → coller prompt bi → envoyer</p>
+<pre id="p45">CHARACTER – COUMBA: a 26-year-old Senegalese woman rendered in a stylized 3D life-simulation video game style (smooth slightly glossy skin, clean CGI, cinematic PC game look). Deep brown skin with warm golden undertone, sharp almond-shaped dark brown eyes with a confident half-lidded gaze, thick perfectly shaped arched eyebrows, high cheekbones, full lips with nude-brown lipstick, a tiny gold nose stud. Very long sleek black box braids falling to her waist, middle part. Gold hoop earrings. Outfit: fitted black blazer over a black top, thin gold necklace, gold bracelets. Personality: calm, confident, sarcastic, slight smirk, never loses her cool. CHARACTER – NDÈYE: a 25-year-old Senegalese woman in a stylized 3D life-simulation video game style. Light brown skin with freckles on her cheeks, big expressive round eyes, short curly reddish-brown afro, small silver stud earrings. Wears an oversized light denim jacket over a white t-shirt. Personality: funny, nervous, bad liar, very expressive face.
+
+SETTING: A small room with olive-green walls, a white table, an old-fashioned grey lie detector machine on the table with a green light and a red light, four needles drawing lines on a roll of paper. Warm lamp light.
+
+SHOT: Two-shot. Ndèye sighs with relief and smiles. Ndèye is now wearing large gold hoop earrings. Coumba leans forward slowly and stares at the earrings; Ndèye quickly covers her ears with both hands.
+
+DIALOGUE (the characters speak clear, natural French):
+Coumba: &quot;Dernière question. C&#x27;est mes boucles d&#x27;oreilles que tu portais à son anniversaire ?&quot;
+
+STYLE: stylized 3D life-simulation video game look, cinematic, vertical 9:16, shallow depth of field, soft natural lighting, subtle character idle animations (blinking, small head tilts), realistic lip-sync with the dialogue. Audio: only the spoken dialogue and light room ambience, no music. No text, no subtitles, no watermark on screen.
+VOICES: Coumba = calm, low, confident young female voice, French with a light Senegalese accent, slightly sarcastic tone.
+End on Ndèye&#x27;s shocked face, hold for one second.</pre><button class="big" data-c="p45">Copier</button><div class="sub"><p class="lab">Sous-titres pour CapCut (texte bi ñuy gis ci suuf)</p><pre id="s45">Dernière question. C&#x27;est mes boucles d&#x27;oreilles que tu portais à son anniversaire ?</pre><button data-c="s45">Copier sous-titres</button></div></article></div></section>
+<section class="band" id="montage"><p class="step">Montage</p><h2>Boole clips yi te nga publier</h2>
+<ol>
+<li>Ubbil <b>CapCut</b> → Nouveau projet → tànnal clips yi <b>ci ordre bi</b> (Segment 1, 2, 3…).</li>
+<li>Gemini dafay defar ay clips yu tollu ci <b>8 secondes</b>. Su clip bi amee lu dul baax ci njeexitalam, dagg ko.</li>
+<li>Bësal <b>Texte → Sous-titres automatiques</b>, walla nga coller « Sous-titres pour CapCut » yi ci kaw. Style : bindin bu weex, contour bu ñuul, ci suuf ci digg bi.</li>
+<li>Yokkal texte « hook » bi ci kaw clip bu jëkk bi ci 2 ba 3 secondes yu jëkk yi.</li>
+<li>Yokkal benn musique de suspense bu ndaw (volume bu suufe, 10 ba 15 %).</li>
+<li>Exportal ci 1080p → TikTok → Publier → collal <b>Légende TikTok</b> bi.</li>
+</ol>
+<p class="intro"><b>Su xar-kanam bi soppeekoo ci benn clip :</b> regénérer clip boobu rekk, te nga seet ndax dugal nga photo bu baax bi.</p>
+</section>
+<footer class="band"><p>Coumba ak personnages yi ñoo bees, ñu defar leen ci sa projet. Sa bopp moo leen moom.</p></footer>
+<script>{
+document.addEventListener('click',async e=>{const b=e.target.closest('button[data-c]');if(!b)return;const t=document.getElementById(b.dataset.c).textContent,o=b.textContent;
+try{await navigator.clipboard.writeText(t);b.textContent='Copié ✓';b.classList.add('done')}catch(_){const r=document.createRange();r.selectNodeContents(document.getElementById(b.dataset.c));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Texte bi tànnu na, copier ko'}
+setTimeout(()=>{b.textContent=o;b.classList.remove('done')},2000)});
+}</script>
+<script>{
+const K='coumba-photos';let P={};try{P=JSON.parse(localStorage.getItem(K)||'{}')}catch(_){}
+const paint=()=>document.querySelectorAll('.av[data-ch]').forEach(f=>{const u=P[f.dataset.ch],old=f.querySelector('img,svg');if(u){if(old.tagName!=='IMG'){const i=document.createElement('img');i.alt='';old.replaceWith(i)}f.querySelector('img').src=u}});
+paint();
+document.addEventListener('change',e=>{const inp=e.target.closest('input[data-up]');if(!inp||!inp.files[0])return;const fr=new FileReader();fr.onload=()=>{const im=new Image();im.onload=()=>{const s=200,c=document.createElement('canvas');c.width=c.height=s;const x=c.getContext('2d'),m=Math.min(im.width,im.height);x.drawImage(im,(im.width-m)/2,(im.height-m)/4,m,m,0,0,s,s);P[inp.dataset.up]=c.toDataURL('image/jpeg',.8);try{localStorage.setItem(K,JSON.stringify(P))}catch(_){}paint()};im.src=fr.result};fr.readAsDataURL(inp.files[0])});
+}</script>
+</body></html>

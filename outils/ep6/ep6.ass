@@ -1,0 +1,56 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Montserrat Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,330,1
+Style: Card,Anton,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,9,0,8,40,40,170,1
+Style: Sign,Anton,50,&H00151515,&H00151515,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: End,Anton,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,9,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.10,0:00:03.95,Sub,,0,0,0,,Maman Binetou… on part trois jours.
+Dialogue: 0,0:00:04.05,0:00:05.95,Sub,,0,0,0,,Et les cadeaux ?
+Dialogue: 0,0:00:06.05,0:00:07.90,Sub,,0,0,0,,On va payer combien de bagages ?
+Dialogue: 0,0:00:08.10,0:00:10.00,Sub,,0,0,0,,Yàlla rekk moo xam.\N{\c&H33CCFF&\fs52}(Seul Dieu sait)
+Dialogue: 0,0:00:12.13,0:00:13.98,Sub,,0,0,0,,Madame, vous ne pouvez pas…
+Dialogue: 0,0:00:14.08,0:00:15.93,Sub,,0,0,0,,Tu as mangé ?
+Dialogue: 0,0:00:18.13,0:00:20.03,Sub,,0,0,0,,Ci turu Yàlla.\N{\c&H33CCFF&\fs52}(Au nom de Dieu)
+Dialogue: 0,0:00:22.10,0:00:24.00,Sub,,0,0,0,,Bienvenue au Maroc ! Lucas… et sa reine !
+Dialogue: 0,0:00:25.55,0:00:26.95,Sub,,0,0,0,,Je lui ai rien dit !
+Dialogue: 0,0:00:27.05,0:00:28.45,Sub,,0,0,0,,C'est sur Instagram, mon frère.
+Dialogue: 0,0:00:28.55,0:00:30.05,Sub,,0,0,0,,Même le Maroc a vu.
+Dialogue: 0,0:00:30.28,0:00:32.03,Sub,,0,0,0,,Je vous présente ma sœur, Salma.
+Dialogue: 0,0:00:35.08,0:00:35.98,Sub,,0,0,0,,Elles se parlent pas ?
+Dialogue: 0,0:00:35.98,0:00:36.98,Sub,,0,0,0,,Si. Là, elles parlent.
+Dialogue: 0,0:00:37.03,0:00:37.98,Sub,,0,0,0,,Thé ?
+Dialogue: 0,0:00:38.03,0:00:39.08,Sub,,0,0,0,,Ataya.
+Dialogue: 0,0:00:39.18,0:00:40.53,Sub,,0,0,0,,Pour toi, maman : 800 dirhams.
+Dialogue: 0,0:00:40.58,0:00:41.58,Sub,,0,0,0,,100.
+Dialogue: 0,0:00:41.63,0:00:42.83,Sub,,0,0,0,,700, prix d'ami.
+Dialogue: 0,0:00:42.88,0:00:44.53,Sub,,0,0,0,,Je suis pas ton amie. 150.
+Dialogue: 0,0:00:44.58,0:00:45.86,Sub,,0,0,0,,Elle négocie toujours comme ça ?
+Dialogue: 0,0:00:45.93,0:00:47.12,Sub,,0,0,0,,Là, elle est gentille.
+Dialogue: 0,0:00:48.48,0:00:49.91,Sub,,0,0,0,,Pas assez de mousse.
+Dialogue: 0,0:00:49.98,0:00:51.20,Sub,,0,0,0,,Chez vous, c'est combien de verres ?
+Dialogue: 0,0:00:51.28,0:00:53.53,Sub,,0,0,0,,Trois. Le premier, amer comme la vie.\NLe deuxième, doux comme l'amour.
+Dialogue: 0,0:00:53.63,0:00:55.17,Sub,,0,0,0,,Le troisième, suave comme la mort.
+Dialogue: 0,0:00:56.52,0:00:57.62,Sub,,0,0,0,,C'est ta femme ?
+Dialogue: 0,0:00:57.72,0:00:59.12,Sub,,0,0,0,,…Pas encore.
+Dialogue: 0,0:01:00.32,0:01:01.37,Sub,,0,0,0,,« Encore. »
+Dialogue: 0,0:01:01.47,0:01:03.21,Sub,,0,0,0,,Il parle trop.
+Dialogue: 0,0:01:03.51,0:01:05.21,Sub,,0,0,0,,Bonne nuit… la reine.
+Dialogue: 0,0:01:05.31,0:01:07.16,Sub,,0,0,0,,Tu l'aimes bien, non ?
+Dialogue: 0,0:01:07.26,0:01:09.16,Sub,,0,0,0,,Coumba ! Yassine a un cousin célibataire !
+Dialogue: 0,0:01:09.26,0:01:10.61,Sub,,0,0,0,,Quoi ?!
+Dialogue: 0,0:01:10.81,0:01:13.21,Sub,,0,0,0,,Bu neexee Yàlla.\N{\c&H33CCFF&\fs52}(Si Dieu le veut)
+Dialogue: 1,0:00:00.05,0:00:01.70,Card,,0,0,0,,{\fad(150,200)}AÉROPORT DE DAKAR
+Dialogue: 1,0:00:10.08,0:00:11.73,Card,,0,0,0,,{\fad(150,200)}DAKAR → MARRAKECH
+Dialogue: 1,0:00:20.10,0:00:21.75,Card,,0,0,0,,{\fad(150,200)}MARRAKECH
+Dialogue: 1,0:00:39.13,0:00:40.78,Card,,0,0,0,,{\fad(150,200)}LE SOUK
+Dialogue: 1,0:00:20.05,0:00:22.00,Sign,,0,0,0,,{\pos(896,615)\frz2}LUCAS +\NSA REINE
+Dialogue: 2,0:01:13.34,0:01:15.74,End,,0,0,0,,{\fad(300,0)}À SUIVRE…\N{\c&H33CCFF&}ÉPISODE 7

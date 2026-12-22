@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Hook,Anton,120,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,10,0,5,0,0,0,1
+Style: Label,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,9,0,5,0,0,0,1
+Style: Small,Montserrat Black,46,&H0033CCFF,&H0033CCFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,5,0,0,0,1
+Style: Code,DejaVu Sans Mono,36,&H00D8EAF5,&H00D8EAF5,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Sub,Montserrat Black,66,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,330,1
+Style: CTA,Anton,140,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,12,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:02.87,Hook,,0,0,0,,{\pos(540,330)\fad(100,0)}COMMENT JE CRÉE\N{\c&H0033CCFF&}COUMBA AVEC L'IA
+Dialogue: 0,0:00:02.87,0:00:05.37,Label,,0,0,0,,{\pos(540,250)\fad(150,0)}1. L'IMAGE DU PERSONNAGE
+Dialogue: 0,0:00:03.27,0:00:05.37,Small,,0,0,0,,{\pos(540,1560)\fad(200,0)}Créée avec Gemini, en style jeu vidéo 3D
+Dialogue: 0,0:00:05.37,0:00:10.37,Label,,0,0,0,,{\pos(540,250)\fad(150,0)}2. LE PROMPT
+Dialogue: 0,0:00:05.67,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,540)\fad(120,0)}{\c&H0033CCFF&}PERSONNAGES :
+Dialogue: 0,0:00:06.00,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,612)\fad(120,0)}COUMBA (image « Coumba cicatrice »)
+Dialogue: 0,0:00:06.33,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,684)\fad(120,0)}YAAY BINETOU · KARIM
+Dialogue: 0,0:00:06.66,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,828)\fad(120,0)}{\c&H0033CCFF&}PLANS :
+Dialogue: 0,0:00:06.99,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,900)\fad(120,0)}Plan 2 : elle tend le bouquet
+Dialogue: 0,0:00:07.32,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,972)\fad(120,0)}à sa mère : « Maman, c'est pour toi. »
+Dialogue: 0,0:00:07.65,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,1044)\fad(120,0)}Plan 4 : sans le regarder :
+Dialogue: 0,0:00:07.98,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,1116)\fad(120,0)}« Maintenant, c'est pour elle. »
+Dialogue: 0,0:00:08.31,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,1188)\fad(120,0)}Plan 6 : petite pause : « Non. »
+Dialogue: 0,0:00:08.64,0:00:10.37,Code,,0,0,0,,{\an7\pos(110,1332)\fad(120,0)}{\c&H0033CCFF&}LANGUE : FRANÇAIS UNIQUEMENT.
+Dialogue: 1,0:00:10.37,0:00:18.37,Label,,0,0,0,,{\pos(540,250)}3. LE RÉSULTAT
+Dialogue: 0,0:00:10.42,0:00:11.81,Sub,,0,0,0,,Maman, c'est pour toi.
+Dialogue: 0,0:00:11.87,0:00:13.35,Sub,,0,0,0,,…C'était pour toi.
+Dialogue: 0,0:00:13.42,0:00:14.81,Sub,,0,0,0,,Maintenant, c'est pour elle.
+Dialogue: 0,0:00:14.87,0:00:16.77,Sub,,0,0,0,,Il est gentil, hein ?
+Dialogue: 0,0:00:16.84,0:00:18.37,Sub,,0,0,0,,Non.
+Dialogue: 0,0:00:18.42,0:00:20.99,CTA,,0,0,0,,{\pos(540,1180)\fad(150,0)}COMMENTE\N{\c&H0033CCFF&\fs200}« PROMPT »
+Dialogue: 0,0:00:18.87,0:00:20.99,Small,,0,0,0,,{\pos(540,1500)\fad(200,0)\fs58}et reçois mon kit gratuit en message

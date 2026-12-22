@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Anton;src:url(../font/Anton.ttf)}
+@font-face{font-family:Mont;src:url(../font/Montserrat.ttf)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Mont,sans-serif;color:#2a2118;font-size:11.5pt;line-height:1.55}
+.page{width:210mm;height:297mm;padding:20mm 18mm;position:relative;page-break-after:always;overflow:hidden;background:#fbf6ee}
+.cover{padding:0;background:#120d08 url(cover.png) center top/cover no-repeat}
+.cover .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.92) 78%)}
+.cover .txt{position:absolute;left:18mm;right:18mm;bottom:22mm;color:#fff}
+.tag{display:inline-block;background:#c8102e;color:#fff;font-family:Anton;letter-spacing:1px;padding:4px 14px;border-radius:30px;font-size:13pt}
+h1{font-family:Anton;font-weight:400;font-size:44pt;line-height:1.02;margin:10px 0 8px;text-transform:uppercase}
+h1 span{color:#ffcc33}
+.cover p{font-size:13pt;margin:0;color:#eee}
+h2{font-family:Anton;font-weight:400;font-size:26pt;text-transform:uppercase;margin:0 0 4px;color:#120d08}
+h2 small{display:block;font-family:Mont;font-weight:700;font-size:10pt;color:#c8102e;letter-spacing:2px}
+h3{font-weight:800;font-size:13pt;margin:16px 0 6px}
+.lead{color:#5b4c3c;margin:4px 0 14px}
+pre{background:#1d1712;color:#f5ead8;border-left:5px solid #ffcc33;padding:12px 14px;border-radius:6px;font-family:'DejaVu Sans Mono',monospace;font-size:8.6pt;line-height:1.45;white-space:pre-wrap;margin:6px 0 10px}
+pre b{color:#ffcc33;font-weight:700}
+.box{background:#fff;border:1px solid #e8dcc8;border-radius:10px;padding:12px 16px;margin:10px 0}
+.rule{display:flex;gap:12px;margin:10px 0;align-items:flex-start}
+.n{flex:0 0 34px;height:34px;border-radius:50%;background:#ffcc33;font-family:Anton;font-size:16pt;display:flex;align-items:center;justify-content:center}
+.rule p{margin:0}
+ul.check{list-style:none;padding:0;margin:6px 0}
+ul.check li{padding:5px 0 5px 28px;position:relative;border-bottom:1px dashed #e3d6c1}
+ul.check li:before{content:"";position:absolute;left:2px;top:9px;width:13px;height:13px;border:2px solid #c8102e;border-radius:3px}
+.foot{position:absolute;bottom:10mm;left:18mm;right:18mm;font-size:8.5pt;color:#9a8a76;display:flex;justify-content:space-between}
+.cta{background:#120d08;color:#fff}
+.cta h2{color:#fff}
+.cta .big{font-family:Anton;font-size:30pt;color:#ffcc33;line-height:1.1;margin:20px 0}
+.cta .box{background:#221a12;border-color:#3a2d20;color:#eee}
+</style></head><body>
+
+<div class="page cover"><div class="shade"></div>
+<div class="txt">
+<span class="tag">KIT GRATUIT</span>
+<h1>Crée ton personnage <span>animé 3D</span> avec l'IA</h1>
+<p>Les prompts exacts utilisés pour créer la série <b>Coumba</b>. Copie, colle, crée.</p>
+</div></div>
+
+<div class="page">
+<h2><small>AVANT DE COMMENCER</small>Ce que tu vas obtenir</h2>
+<p class="lead">Ce kit te donne la méthode et les modèles de prompts pour créer un personnage animé en style jeu vidéo 3D, et ta première scène qui parle, avec <b>Google Gemini</b>.</p>
+<div class="box"><b>Tu as besoin de :</b>
+<ul class="check">
+<li>Un compte Google avec Gemini (création d'images et de vidéos)</li>
+<li>Une idée de personnage : qui il est, comment il parle, ce qui le rend unique</li>
+<li>CapCut (gratuit) pour assembler tes clips</li>
+</ul></div>
+<h3>La méthode en 3 étapes</h3>
+<div class="rule"><div class="n">1</div><p><b>Le personnage.</b> Tu crées une image de référence. C'est elle qui garde le même visage dans toutes tes vidéos.</p></div>
+<div class="rule"><div class="n">2</div><p><b>La scène.</b> Tu écris un prompt vidéo de 10 secondes : style, personnages, décor, plans, dialogues.</p></div>
+<div class="rule"><div class="n">3</div><p><b>L'assemblage.</b> Tu mets les clips bout à bout, tu ajoutes les sous-titres et tu publies.</p></div>
+<h3>Le secret de Coumba</h3>
+<p>Un personnage qui marche a <b>une signature</b> : un détail visuel (sa cicatrice, son œil rouge) et une phrase qu'elle répète. Le public la reconnaît en une seconde.</p>
+<div class="foot"><span>Kit gratuit · Série Coumba</span><span>2</span></div>
+</div>
+
+<div class="page">
+<h2><small>ÉTAPE 1</small>Le prompt du personnage</h2>
+<p class="lead">Dans Gemini → <b>Créer une image</b>. Remplace ce qui est en <b>jaune</b> par ton personnage.</p>
+<pre>Character reference portrait, vertical 9:16. In-game screenshot from a
+remastered early-2000s open-world 3D console video game: semi-realistic
+3D game character, slightly low-poly face and hands, painted textures with
+baked lighting, slightly plastic skin, warm golden haze. Muted, dusty,
+slightly desaturated warm colors, low contrast, soft shadows.
+Not photorealistic, not a real person.
+
+<b>[NOM]: [âge], [origine], [peau], [cheveux], [yeux], [signe distinctif].
+Wearing [vêtements]. [Expression : calme / froide / souriante...].</b>
+
+Standing in the center, from the head down to the upper thighs, facing
+the camera, camera slightly below eye level.
+Background: <b>[décor : une rue de Dakar, un riad, un salon...]</b>,
+softly blurred. No text.</pre>
+<h3>Astuce : garder le même style pour tous</h3>
+<p>Pour ton 2<sup>e</sup> personnage, ajoute ton premier personnage comme image, et commence le prompt par :</p>
+<pre>Use the uploaded image ONLY as a style reference. Copy exactly the same
+art style, colors, lighting and rendering. Do NOT copy the face, hair
+or clothes. Create a completely different character.</pre>
+<div class="foot"><span>Kit gratuit · Série Coumba</span><span>3</span></div>
+</div>
+
+<div class="page">
+<h2><small>ÉTAPE 2</small>Le prompt de la scène (10 s)</h2>
+<p class="lead">Gemini → <b>Créer une vidéo</b> → ajoute les images de tes personnages (3 maximum) → colle ce prompt.</p>
+<pre><b>LANGUE :</b> TOUS LES DIALOGUES SONT PARLÉS EN FRANÇAIS UNIQUEMENT.
+Aucun mot en anglais. Ne pas traduire les répliques.
+
+<b>STYLE VISUEL :</b> ÇA DOIT RESSEMBLER À UN JEU VIDÉO, PAS À UN FILM :
+cinématique in-game d'un jeu vidéo 3D en monde ouvert (remaster d'un jeu
+console du début des années 2000). Visages légèrement low-poly, textures
+peintes, peau légèrement plastique, animations un peu rigides. Couleurs
+chaudes, mates et désaturées. Respecter le style des images fournies.
+Aucun photoréalisme. Format vertical 9:16.
+
+<b>CAMÉRA :</b> plans fixes, champ / contrechamp, coupes franches toutes
+les 2 secondes. Plans taille et gros plans de face.
+
+<b>PERSONNAGES</b> (garder exactement les visages des images fournies) :
+<b>[NOM] (utiliser l'image de [NOM]) : [description courte].</b>
+
+<b>DÉCOR :</b> <b>[lieu, objets, lumière]</b>.
+
+<b>PLANS :</b>
+Plan 1 (0–2 s) : <b>[plan large : qui est où]</b>
+Plan 2 (2–4 s) : gros plan de face sur <b>[NOM]</b>, il dit : « <b>[réplique]</b> »
+Plan 3 (4–6 s) : gros plan de face sur <b>[NOM]</b> : « <b>[réplique]</b> »
+Plan 4 (6–10 s) : <b>[la chute : un regard, une phrase courte, un silence]</b>
+
+<b>SON :</b> dialogues clairs EN FRANÇAIS. <b>[type de voix de chaque
+personnage]</b>. Ambiance <b>[sons du lieu]</b>. Pas de musique.
+PAS de texte, PAS de sous-titres, PAS de logo à l'écran.
+
+<b>RAPPEL :</b> les personnages parlent UNIQUEMENT EN FRANÇAIS.</pre>
+<div class="foot"><span>Kit gratuit · Série Coumba</span><span>4</span></div>
+</div>
+
+<div class="page">
+<h2><small>ÉTAPE 3</small>Les 5 règles qui changent tout</h2>
+<div class="rule"><div class="n">1</div><p><b>Écris le prompt en français.</b> Si le prompt est en anglais, Gemini fait souvent parler les personnages en anglais.</p></div>
+<div class="rule"><div class="n">2</div><p><b>3 images maximum par vidéo.</b> Au-delà, Gemini mélange les visages. Un 4<sup>e</sup> personnage ? Fais-le parler hors champ.</p></div>
+<div class="rule"><div class="n">3</div><p><b>Jamais de texte dans la vidéo.</b> L'IA écrit mal. Les panneaux, écrans et titres, tu les ajoutes au montage.</p></div>
+<div class="rule"><div class="n">4</div><p><b>Une scène = une idée = une chute.</b> 10 secondes, 2 ou 3 répliques courtes, et ça se termine sur un regard ou une phrase choc.</p></div>
+<div class="rule"><div class="n">5</div><p><b>Répète le style dans chaque prompt.</b> Ne compte pas sur Gemini pour s'en souvenir : copie le bloc STYLE à chaque fois.</p></div>
+<h3>Checklist avant de publier</h3>
+<ul class="check">
+<li>Les visages sont les mêmes d'un clip à l'autre</li>
+<li>Les sous-titres sont lisibles (blanc, contour noir, en bas)</li>
+<li>Les 2 premières secondes donnent envie de rester</li>
+<li>La fin donne envie de voir l'épisode suivant</li>
+<li>Une miniature avec un titre court et gros</li>
+</ul>
+<div class="foot"><span>Kit gratuit · Série Coumba</span><span>5</span></div>
+</div>
+
+<div class="page cta">
+<h2><small style="color:#ffcc33">ET APRÈS ?</small>Tu veux aller plus loin ?</h2>
+<p>Ce kit, c'est le début. Dans la <b>formation complète</b>, je te montre tout ce que j'ai appris en créant la série Coumba :</p>
+<div class="box">
+<ul class="check" style="border:0">
+<li>Écrire des histoires qui accrochent, épisode après épisode</li>
+<li>Tous mes prompts, scène par scène</li>
+<li>Corriger les erreurs de Gemini (visages, langue, style)</li>
+<li>Voix, musique, sous-titres et montage</li>
+<li>Miniatures, descriptions et hashtags qui marchent</li>
+</ul></div>
+<div class="big">Inscris-toi pour être prévenu(e) en premier.</div>
+<p>Suis <b>Coumba</b> sur Instagram et TikTok, et réponds « <b>FORMATION</b> » en message privé.</p>
+<div class="foot" style="color:#8a7a66"><span>Kit gratuit · Série Coumba</span><span>6</span></div>
+</div>
+
+</body></html>
